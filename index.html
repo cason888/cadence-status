@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta http-equiv="refresh" content="300">
+<title>Cadence OS status</title>
+<style>
+:root{--bg:#0b0d10;--line:#1d2229;--fg:#dfe3e8;--mute:#7c8591;--up:#3ccf6e;--down:#ff5d5d;--amber:#e3b341}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--fg);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:720px;margin:0 auto;padding:18px 14px 40px}
+.brand{font-size:11px;letter-spacing:.28em;color:var(--mute);font-weight:600}
+.upd{font-size:clamp(26px,8vw,36px);font-weight:700;letter-spacing:-.02em;margin-top:2px}
+.ago{color:var(--mute);font-size:13px}
+.stale .upd,.stale .ago{color:var(--amber)}
+h2{font-size:11px;letter-spacing:.2em;color:var(--mute);font-weight:600;margin:26px 0 8px;padding-bottom:6px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px 18px}
+dt{color:var(--mute);font-size:12px}
+dd{font-size:17px;font-weight:600}
+.big dd{font-size:22px}
+.up{color:var(--up)}.down{color:var(--down)}
+ul{list-style:none}
+.acc li{padding:9px 0;border-bottom:1px solid var(--line)}
+.l1,.l2{display:flex;align-items:center;gap:10px}
+.l2{margin-top:5px}
+.tag{font-weight:650;white-space:nowrap}
+.stage{color:var(--mute);font-size:13px;flex:1}
+.bal{font-weight:600}
+.bar{width:90px;height:5px;background:var(--line);border-radius:3px;overflow:hidden;flex:none}
+.bar i{display:block;height:100%;background:var(--fg)}
+.dots{display:flex;gap:4px;flex:none}
+.dots i{width:9px;height:9px;border-radius:50%;border:1px solid var(--mute)}
+.dots i.on{background:var(--fg);border-color:var(--fg)}
+.sub{color:var(--mute);font-size:13px;flex:1}
+.sub b{font-weight:600}
+.st{font-size:12px;padding:1px 8px;border-radius:9px;border:1px solid var(--line);white-space:nowrap}
+.st.idle{color:var(--mute)}.st.open{color:var(--amber);border-color:var(--amber)}
+.st.up{border-color:var(--up)}.st.down{border-color:var(--down)}
+.log li{display:flex;gap:12px;padding:4px 0;font-size:14px}
+.log time{color:var(--mute);flex:none;min-width:44px}
+.log .d{min-width:88px}
+.none{color:var(--mute);font-size:14px}
+footer{margin-top:30px;color:var(--mute);font-size:12px}
+</style></head><body><main id="top">
+<div class="brand">CADENCE OS</div>
+<!--stamp--><div class="upd" data-at="2026-11-30T03:06:20.419Z">Updated Nov 30, 11:06 MYT</div><div class="ago"></div><!--/stamp-->
+
+<h2>BOT</h2>
+<dl><div><dt>Browser link</dt><dd class="up">Connected</dd></div><div><dt>Trading</dt><dd class="up">On, trades by itself</dd></div><div><dt>Today's side</dt><dd class="">Sell (short), day average 26,822</dd></div><div><dt>Trading hours</dt><dd class="">Open now</dd></div></dl>
+
+<h2>MONEY</h2>
+<dl class="big"><div><dt>Spent</dt><dd class="">$1,573</dd></div><div><dt>Paid out</dt><dd class="">$0</dd></div><div><dt>Payout asked</dt><dd class="">$900</dd></div><div><dt>Coming, est.</dt><dd class="">$8,895</dd></div><div><dt>Net</dt><dd class="down">-$1,573</dd></div></dl>
+<dl style="margin-top:12px"><div><dt>Evals bought</dt><dd class="">27</dd></div><div><dt>Passed</dt><dd class="">8</dd></div><div><dt>Blown</dt><dd class="">17</dd></div><div><dt>Pass rate</dt><dd class="">30%</dd></div></dl>
+
+<h2><span>ACCOUNTS ALIVE</span><span>10</span></h2>
+<ul class="acc"><li><div class="l1"><span class="tag">Funded 25K ·001</span><span class="stage">Win days</span><span class="bal">$27,152</span></div><div class="l2"><div class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><span class="sub">2/5 win days · <b class="up">+$2,152</b></span><span class="st up">won</span></div></li><li><div class="l1"><span class="tag">Funded 25K ·002</span><span class="stage">Win days</span><span class="bal">$27,558</span></div><div class="l2"><div class="dots"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></div><span class="sub">4/5 win days · <b class="up">+$2,558</b></span><span class="st up">won</span></div></li><li><div class="l1"><span class="tag">Funded 25K ·005</span><span class="stage">Win days</span><span class="bal">$27,188</span></div><div class="l2"><div class="dots"><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i></div><span class="sub">2/5 win days · <b class="up">+$2,188</b></span><span class="st up">won</span></div></li><li><div class="l1"><span class="tag">Funded 25K ·008</span><span class="stage">Win days</span><span class="bal">$26,986</span></div><div class="l2"><div class="dots"><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><span class="sub">1/5 win days · <b class="up">+$1,986</b></span><span class="st up">won</span></div></li><li><div class="l1"><span class="tag">Eval 50K ·007</span><span class="stage">Eval</span><span class="bal">$51,457</span></div><div class="l2"><div class="bar"><i style="width:48.5%"></i></div><span class="sub"><b class="up">+$1,457</b> of $3,000</span><span class="st up">won</span></div></li><li><div class="l1"><span class="tag">Eval 50K ·008</span><span class="stage">Eval</span><span class="bal">$51,457</span></div><div class="l2"><div class="bar"><i style="width:48.5%"></i></div><span class="sub"><b class="up">+$1,457</b> of $3,000</span><span class="st up">won</span></div></li><li><div class="l1"><span class="tag">Eval 50K ·005</span><span class="stage">Eval</span><span class="bal">$50,000</span></div><div class="l2"><div class="bar"><i style="width:0.0%"></i></div><span class="sub"><b class="">$0</b> of $3,000</span><span class="st idle">not yet</span></div></li><li><div class="l1"><span class="tag">Eval 50K ·006</span><span class="stage">Eval</span><span class="bal">$49,705</span></div><div class="l2"><div class="bar"><i style="width:0.0%"></i></div><span class="sub"><b class="down">-$295</b> of $3,000</span><span class="st open">open</span></div></li><li><div class="l1"><span class="tag">Eval 25K ·011</span><span class="stage">Eval</span><span class="bal">$25,115</span></div><div class="l2"><div class="bar"><i style="width:9.2%"></i></div><span class="sub"><b class="up">+$115</b> of $1,250</span><span class="st down">lost</span></div></li><li><div class="l1"><span class="tag">Eval 25K ·022</span><span class="stage">Eval</span><span class="bal">$25,028</span></div><div class="l2"><div class="bar"><i style="width:2.2%"></i></div><span class="sub"><b class="up">+$28</b> of $1,250</span><span class="st up">won</span></div></li></ul>
+
+<h2>LATEST ACTIVITY</h2>
+<ul class="log"><li><time>11:02</time><span class="">Eval 50K ·006 long 33 MNQ</span></li><li><time>10:55</time><span class="">Eval 50K ·008 long 33 MNQ</span></li><li><time>10:53</time><span class="">Eval 50K ·007 long 33 MNQ</span></li><li><time>10:53</time><span class="">Eval 50K ·006 new account, now live</span></li><li><time>10:53</time><span class="">Eval 50K ·005 new account, now live</span></li><li><time>10:53</time><span class="">Eval 50K ·008 new account, now live</span></li><li><time>10:53</time><span class="">Eval 50K ·007 new account, now live</span></li><li><time>10:48</time><span class="">bought evals $386</span></li><li><time>07:55</time><span class="">Funded 25K ·001 long 10 MNQ</span></li><li><time>07:54</time><span class="">Eval 25K ·022 long 19 MNQ</span></li><li><time>07:54</time><span class="">Eval 25K ·011 long 19 MNQ</span></li><li><time>07:54</time><span class="up">Funded 25K ·008 big try won +$1,986</span></li><li><time>07:19</time><span class="">Funded 25K ·008 long 10 MNQ</span></li><li><time>07:17</time><span class="">Funded 25K ·005 long 10 MNQ</span></li><li><time>07:17</time><span class="down">Eval 25K ·023 blown</span></li></ul>
+
+<h2><span>FINISHED, LAST 7 DAYS</span><span>18</span></h2>
+<ul class="log"><li><time class="d">Nov 30</time><span class="down">Eval 25K ·023 blown</span></li><li><time class="d">Nov 30</time><span class="down">Eval 25K ·021 blown</span></li><li><time class="d">Nov 30</time><span class="down">Funded 25K ·007 blown</span></li><li><time class="d">Nov 27</time><span class="up">Eval 25K ·014 passed</span></li><li><time class="d">Nov 27</time><span class="down">Eval 25K ·018 blown</span></li><li><time class="d">Nov 27</time><span class="down">Funded 25K ·006 blown</span></li><li><time class="d">Nov 27</time><span class="down">Eval 25K ·016 blown</span></li><li><time class="d">Nov 26</time><span class="up">Eval 25K ·019 passed</span></li><li><time class="d">Nov 26</time><span class="up">Eval 25K ·020 passed</span></li><li><time class="d">Nov 26</time><span class="up">Eval 25K ·013 passed</span></li><li><time class="d">Nov 26</time><span class="down">Funded 25K ·004 blown</span></li><li><time class="d">Nov 25</time><span class="up">Eval 25K ·017 passed</span></li><li><time class="d">Nov 25</time><span class="down">Funded 25K ·003 blown</span></li><li><time class="d">Nov 24</time><span class="down">Eval 25K ·001 blown</span></li><li><time class="d">Nov 23</time><span class="down">Eval 25K ·015 blown</span></li><li><time class="d">Nov 23</time><span class="up">Eval 25K ·002 passed</span></li><li><time class="d">Nov 23</time><span class="up">Eval 25K ·004 passed</span></li><li><time class="d">Nov 23</time><span class="down">Eval 25K ·012 blown</span></li></ul>
+
+<footer>Times are Malaysia time. Page refreshes itself every 5 minutes.</footer>
+</main>
+<script>
+var u=document.querySelector('.upd'),m=Math.round((Date.now()-Date.parse(u.dataset.at))/60000);
+document.querySelector('.ago').textContent=m<1?'just now':m<120?m+' min ago':Math.round(m/60)+' hours ago';
+if(m>15){document.body.classList.add('stale');document.querySelector('.ago').textContent+=', not fresh: the bot PC may be off'}
+</script>
+</body></html>
